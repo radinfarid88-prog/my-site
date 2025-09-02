@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0%;
+    background:url(ha.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.my-box {
+    background-color: rgba(0, 0, 0,50%);
+    color: azure;
+    width: 50;
+    min-width: 420px;
+    max-width: 600px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 60px 20px 10px;
+}
+.avatar{
+width: 100px;
+height: 100px;
+border-radius: 50px;
+position: absolute;
+left: 50%;
+top: -50px;
+bottom: 50%;
+transform:translate(-50%,0) ;
+}
+.my-box h1{
+    text-align: center;
+    margin: 0;
+    padding: 00 20px;
+}
+.my-box p{
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+}
+.my-box a{
+    font-size: 18px;
+    color: rgb(37, 151, 252);
+    text-decoration: none;
+}
+.my-box a:hover{
+    color: blue;
+}
+.my-box input{
+    width: 100%;
+    margin: 5px 0px 20px;
+}
+.my-box input[type="text"],
+.my-box input[type="password"]{
+    background: transparent;
+    border: none;
+    border-bottom: solid 1px white;
+    height: 40px;
+    font-size: 20px;
+    color: #fff;
+    outline: none;
+
+}
+.my-box input[type="submit"]{
+    background-color: #1900ff;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+}
+.my-box input[type="submit"]:hover{
+    background-color:green;
+    cursor: pointer;
+}
